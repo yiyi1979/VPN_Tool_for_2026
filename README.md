@@ -125,7 +125,7 @@ https://skylumo.com/index.php#/register?code=IAaHgyDf
 
  
 ## 五、星辰VPN
-直达官网：  [直达官网](https://c.kilxs.cn/?code=261oizsk) 
+直达官网：  [直达官网](https://xc1.luniu8.com/?code=261oizsk) 
 
 星辰VPN优惠码85折限用一次：SILENT15    
 星辰VPN优惠码9折：XINCHENG9，购买时输入优惠码更低价
