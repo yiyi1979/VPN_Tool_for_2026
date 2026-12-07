@@ -5,7 +5,12 @@ VPNs that work in China, VPNs that can be used when traveling in China
 
 Here, everyone can find a VPN that suits their needs, including fast VPNs and options costing as little as ¥2 per month.
 
-# 🔥 YepFast (Monthly) vs mojie 魔戒 (Traffic-Based) vs skylumo Accelerator vs 良心云 vs 星辰VPN Comparison
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+Additional Resources:Why Do Overseas Chinese Need a VPN to Access Chinese Content? Latest November 2026 Recommendations for China Return VPNs: https://github.com/yiyi1979/vpn-back-to-china
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+# 🔥 YepFast (Monthly) vs mojie 魔戒 (Traffic-Based) vs NetJet Express vs 良心云 vs 星辰VPN Comparison
 
 Here are several proxy/node services with different pricing models, including monthly subscriptions and traffic-based plans.
 
@@ -82,38 +87,48 @@ Alipay, WeChat Pay, USDT, etc.
 * Backup connections
 * Users who do not want a fixed monthly subscription
 
-## 三、skylumo Accelerator
+## 3. NetJet Express
 
-**<font color="red">Operating stably for 9 years</font>**, with nodes covering many countries. Plans start from ¥9.9/year, with both time-based and traffic-based options. **<font color="red">The advanced plan is only ¥49.9/year</font>, making the annual plan the most cost-effective option.** Payment methods: Alipay and WeChat Pay
+**Official Website:** [Visit Official Website](https://qomjge.xn--66tw07h.com)
 
-**skylumo Accelerator Official Website:**
-https://skylumo.com/index.php#/register?code=IAaHgyDf
+### ⚡ Speed Performance & Service Features
 
-Nodes are available in many countries:
+- Launched in 2025
+- Gemini unlocked on multiple nodes, ChatGPT accessible
+- Native residential IPs in multiple countries
+- China mainland residential routes
+- Dedicated lines with instant 4K streaming
+- Client support across all major platforms
+- Note: Node traffic multipliers include 1×, 3×, and 5×. Higher multipliers consume traffic faster.
 
-## 🌏 Asia
+### 🌐 Server Locations
 
-🇹🇼 Taiwan, 🇭🇰 Hong Kong, 🇯🇵 Japan, 🇻🇳 Vietnam, 🇮🇩 Indonesia, 🇹🇭 Thailand, 🇸🇬 Singapore, 🇮🇳 India, 🇰🇬 Kyrgyzstan, 🇰🇿 Kazakhstan, 🇦🇿 Azerbaijan
+Hong Kong, China | Singapore | Japan | United States | Taiwan, China | Thailand | South Korea | United Kingdom | Germany | Turkey | Italy | India | France
 
-## 🌍 Europe
+### 💰 Plans & Pricing
 
-🇫🇷 France, 🇺🇦 Ukraine, 🇲🇰 North Macedonia, 🇵🇱 Poland, 🇸🇪 Sweden, 🇨🇭 Switzerland, 🇩🇪 Germany, 🇳🇱 Netherlands, 🇩🇰 Denmark, 🇳🇴 Norway, 🇷🇺 Russia, 🇮🇹 Italy, 🇦🇹 Austria, 🇷🇴 Romania, 🇸🇮 Slovenia, 🇹🇷 Turkey
+**1. Lifetime Traffic Plans**
 
-## 🌎 Americas
+| Plan | Price | Total Traffic | Validity |
+|---|---:|---:|---|
+| Trial Plan | ¥6.80 | 20GB | Lifetime |
+| Standard Plan | ¥24.00 | 100GB | Lifetime |
+| Premium Plan | ¥44.00 | 200GB | Lifetime |
+| Advanced Plan | ¥78.00 | 380GB | Lifetime |
+| Master Plan | ¥198.00 | 1,000GB | Lifetime |
+| Ultimate Plan | ¥368.00 | 1,980GB | Lifetime |
 
-🇺🇸 United States, 🇨🇦 Canada, 🇧🇷 Brazil, 🇵🇪 Peru
+**2. Daily Quota Plans**
 
-## 🌍 Middle East / Africa
+| Plan | Price | Duration | Total Traffic | Daily Limit |
+|---|---:|---:|---:|---|
+| Monthly Plan | ¥28.00 | 30 Days | 1,800GB | 60GB/day, reset at midnight |
+| Quarterly Plan | ¥68.00 | 90 Days | 5,400GB | 60GB/day, reset at midnight |
+| Annual Plan | ¥198.00 | 365 Days | 21,900GB | 60GB/day, reset at midnight |
 
-🇮🇶 Iraq, 🇪🇬 Egypt, 🇳🇬 Nigeria, 🇹🇬 Togo
+### 💰 Payment Methods
 
-| Plan                           | Price                       | Traffic              | Simultaneous Devices                        |
-| ------------------------------ | --------------------------- | -------------------- | ------------------------------------------- |
-| Basic Plan                     | ¥6.99 / month (¥9.9/year)   | 50GB / month         | 1 device (limited daily quantity available) |
-| Advanced Plan                  | ¥19.99 / month (¥49.9/year) | 100GB / month        | 3 devices                                   |
-| Premium Plan                   | ¥29.99 / month (¥99.9/year) | 999GB / month        | 10 devices                                  |
-| Basic Unlimited-Time Traffic   | ¥29.90 / one-time           | 50GB until used up   | 1 device                                    |
-| Premium Unlimited-Time Traffic | ¥99.99 / one-time           | 1000GB until used up | 10 devices                                  |
+Alipay, WeChat Pay, cryptocurrencies, and more.
 
 ## 四、良心云 Proxy Service (Backup / Light Use)
 
